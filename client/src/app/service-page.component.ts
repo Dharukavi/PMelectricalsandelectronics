@@ -43,14 +43,15 @@ const SERVICES: Record<string, ServiceInfo> = {
   },
   'washing-machine': {
     name: 'Washing machine repair',
-    title: 'Washing Machine Repair in Coimbatore | PM Electricals & Electronics',
-    description: 'Need washing machine repair in Coimbatore? Contact PM Electricals & Electronics about wash, spin, drainage and other machine problems.',
+    title: 'Washing Machine Service & Repair in Coimbatore | PM Electricals',
+    description: 'Need washing machine service in Coimbatore? Contact PM Electricals about wash, spin, drainage and other machine problems. Call to check motor repair availability.',
     intro: 'If your washing machine will not wash, spin or drain as usual, tell us what happens during a cycle. PM Electricals serves customers in Coimbatore and will call to discuss your request and a possible visit.',
     image: 'https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=1400&q=85', alt: 'Front load washing machine in a laundry room',
     symptoms: ['Machine will not start or finish a cycle', 'Clothes are still wet after the spin cycle', 'Water does not drain or is leaking', 'Unusual movement, noise or vibration'],
     faqs: [
       { question: 'Can I arrange washing machine repair in Coimbatore?', answer: 'Send a service request with your area and a description of the problem, or call the team directly. They will contact you to discuss whether and when a visit can be arranged.' },
       { question: 'What details help with a washing machine request?', answer: 'Share whether it is a front-load or top-load machine, which part of the cycle has a problem, and any warning lights or sounds you noticed.' },
+      { question: 'Do you repair washing machine motors in Coimbatore?', answer: 'Washing machine repair is available to request, but specific motor repair depends on the machine and issue. Call +91 84898 18963 with the make, model and symptoms to check availability.' },
       { question: 'Does submitting the form book a confirmed visit?', answer: 'The form prepares a WhatsApp message for you to send. The team then contacts you to discuss the issue and confirm a suitable time.' }
     ]
   },
