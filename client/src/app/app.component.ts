@@ -22,6 +22,12 @@ export class AppComponent {
   readonly phone = '+918489818963';
   readonly displayPhone = '+91 84898 18963';
   readonly mapsUrl = 'https://maps.app.goo.gl/2Zc32mgmUMHJCiBU6?g_st=awb';
+  readonly serviceAreas = [
+    'Coimbatore', 'Thudiyalur', 'Kurudampalayam', 'Malumichampatti', 'Ashokapuram',
+    'Gandhipuram', 'Ukkadam', 'Gounder Mills', 'R.S. Puram', 'Koundampalayam',
+    'Peelamedu (including Civil Aerodrome Post and Maheshwari Nagar)', 'Sundarapuram',
+    'R.G. Nagar, Periyanaickenpalayam', 'Lakshmi Mills Colony, Pappanaickenpalayam'
+  ];
   menuOpen = false;
   bookingState: 'idle' | 'success' | 'error' = 'idle';
   booking: BookingRequest = { name: '', phone: '', appliance: '', issue: '', area: '', preferredTime: '' };
